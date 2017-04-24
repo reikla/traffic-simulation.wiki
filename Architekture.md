@@ -1,15 +1,97 @@
-# Architektur
-## Beschreibung
-die Aufgabenstellung:
-Implementierung einer verteilten komponentenbasierten Verkehrssimulation.
-Die Sumilation unterstützt:
-- Mikroskopische Simulation der Fahrzeuge (PKW und LKW) und Ampelanlagen
-- Zusammenhängendes Verkehrs-/Straßennetz
-- Geregelte und ungeregelte Kreuzungen
-- Verhalten der Verkehrsteilnehmer wird weitgehend parametrisierbar sein (variabel/zufällig/individuell)
-- Verhalten der Lichtsteueranlage parametrisierbar Regelung über eigenen Prozess
-- Anzahl der über Einfahrtsstraßen in das System zufahrenden Fahrzeuge regelbar
-## Architektur Diagramm 
+#  Architektur
+## Einführung und Ziele
+### Aufgabenstellung
+Beim Projekt "Traffc Sumulation" handelt es sich um ein FH-Projekt im Zuge der Lehrveranstaltng
+Softwarearchitektur. Die wesentliche Aufgabenstellung ist Entwurf, Dokumentation
+und Implementierung einer verteilten komponentenbasierten Verkehrsimulation
+gemäß des Anforderungsdokuments
+
+**Die Simulation sollte wie folgt unterstützen:**
+* Mikroskopische Simulation der Fahrzeuge (PKW und LKW) und Ampelanlagen
+* Zusammenhängendes Verkehrs-/Straßennetz
+* Geregelte und ungeregelte Kreuzungen
+* Verhalten der Verkehrsteilnehmer sollte weitgehend parametrierbar sein (variabel/-
+zufällig/individuell)
+* Verhalten der Lichtsteueranlage parametrierbar Regelung über eigenen Prozess
+* Anzahl der über Einfahrtstraßen in das System zufahrenden Fahrzeuge regelbar
+* Grasche Darstellung und einfache Benutzerschnittstelle Konguration-GUI nicht
+unbedingt notwendig
+
+### Qualitätsziele
+| Qualitätsmerkmal| Beschreibung|
+| ------------- |:-------------|
+|agiler Softwareentwicklungsprozess|reine Entwurfsphase auf ein Mindestmaß zu reduzieren  |
+||im Entwicklungsprozess so früh wie möglich zu ausführbarer Software zu gelangen|
+||in regelmäßigen, kurzen Abständen dem Kunden zur gemeinsamen Abstimmung die Ergebnisse für weitere Abstimmung vorzeigen|
+|komponentenbasierte Entwicklung|mehrere logische Komponente und kein Monolit|
+|Anpassbarkeit|In der Hinsicht auf mögliche Veränderungen oder Erweiterungen müssen die Komponenten zu einem gewissen Teil eine einfache Anpassung ohne größeren Aufwand "vertragen"|
+|Testbarkeit|Die einzelnen Komponenten konnen getrennt voneinander getestet werden.|
+
+### Stakeholder
+| Rolle| Kontakt|Erwartungshaltung |
+| ------------- |:-------------|:-------------|
+|Roland Graf (Auftraggeber)|FH-Mail|Fertigstellung des Projekts nach Anforderungsdokument|
+|||Professionelle Architektur und Designdokumente|
+|Eduard Hirsch(Auftraggeber)|FH-Mail|Fertigstellung des Projekts nach Anforderungsdokument|
+|||Professionelle Architektur und Designdokumente|
+|Teammitglieder|FH-Mail|Beschreibung Softwarearchitektur|
+|||Leichte Umsetzbarkeit|
+|||Gut testbare Komponenten|
+
+## Randbedingungen
+### Technische Rahmenbedingungen
+* C# / .NET
+* Visual Studio 2015 und höher Alternativ kann zur Entwicklung
+Alternativ kann zur Entwicklung auch C#/Mono verwendet werden. Die Abgabe am Ende des Semesters hat aber ausnahmslos als Visual Studio Solution zu erfolgen!
+
+### Organisatorische Rahmenbedingungen
+**Verteilte Zusammenarbeit**
+
+Das Team schafft entsprechende Rahmenbedingungen, dass einzelne Teammitglieder ihre
+Arbeitspakete von einander unabhängig fertigstellen können.
+
+**Vorgehensmodell**
+
+Die Entwicklung erfolgt iterativ und agil. Oene Punkte werden in Paketen nach Scrum-
+Prinzip abgearbeitet. Die Architekturdokumentation, das Designdokument und die
+Umsetzung mussen bis Mitte Juli 2017 abgeschlossen werden. Bei relevanten Anderungen
+werde das entsprechende Dokument unverzüglich angepasst.
+
+**Sourcecodeverwaltung**
+
+Die Verwaltung erfolgt über Github
+
+**Dokumentation**
+
+Alle relevanten Dokumente werden in Deutsch verfasst. Die Dokumentation im Sourcecode
+erfolgt in Englisch.
+
+**Konventionen**
+
+1. ====IN ARBEIT====
+2. ====IN ARBEIT====
+3. ====IN ARBEIT====
+
+## Kontextabgrenzung
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+### Technischer und fachlicher Kontext
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+## Lösungsstrategie
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+## Bausteinsicht
+
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur.png)
 
 Die Traffic Simulation wird in vier verschiedene Komponenten aufgeteilt welche mit der Windows Communication Foundation (WCF) miteinander kommunizieren. Die WCF wurde ausgewählt da es damit sehr einfach möglich ist Interprozesskommunikation (IPC) zu implementieren und Diese in Zukunft sogar auf Webservices umzustellen um die Komponenten auf verschiedenen Systemen laufen zu lassen.
@@ -26,10 +108,53 @@ Steuerung der Ampelanlagen.
 ### Logging
 Logging ist in eine eigenständige Komponente ausgelagert, da mindestens zwei Prozesse Log Meldungen produzieren werden und das nicht über verschiedenste Logfiles verteilt werden soll.
 
-## Allgemeines
+### Allgemeines
 Die Kommunikation zwischen den Komponenten wird mit WCF durchgeführt.
 WCF ist ist eine dienstorientierte Kommunikationsplattform für verteilte Anwendungen in Microsoft Windows. Sie führt viele Netzwerkfunktionen zusammen und stellt sie den Programmierern solcher Anwendungen standardisiert zur Verfügung.
 
-## Zusammenwirken der Komponenten
+### Zusammenwirken der Komponenten
 - Grafisch
 - Textuell
+
+## Laufzeitsicht
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+## Verteilungssicht
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+## Konzepte
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+## Entwurfsentscheidungen
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+## Szenarien
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+## Risiken und technische Schulden
+=======================
+
+=======IN ARBEIT=========
+
+=======================
+## Glossar
+=======================
+
+=======IN ARBEIT=========
+
+=======================
