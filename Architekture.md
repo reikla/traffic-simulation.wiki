@@ -92,7 +92,7 @@ erfolgt in Englisch.
 =======================
 ## Bausteinsicht
 
-![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur.png)
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V2.png)
 
 Die Traffic Simulation wird in vier verschiedene Komponenten aufgeteilt welche mit der Windows Communication Foundation (WCF) miteinander kommunizieren. Die WCF wurde ausgewählt da es damit sehr einfach möglich ist Interprozesskommunikation (IPC) zu implementieren und Diese in Zukunft sogar auf Webservices umzustellen um die Komponenten auf verschiedenen Systemen laufen zu lassen.
 
