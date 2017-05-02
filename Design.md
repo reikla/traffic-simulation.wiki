@@ -1,9 +1,21 @@
 # Vorwort
+Folgender Design basiert auf der Vorgegeben Architektur:
+
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V2.png)
+
+Die Beschreibung erfolgt in mindestens zwei Schritten
+
+1. Bildliche Darstellung des Klassendiagramms jeweiliger Komponente.
+2. Schnittstellenbeschreibung (Die Frage ist, machen wir die Schnittstellenbeschreibung auf der Komponenteneben, wie z.B. Simulation.Engine / Simulation.WebService usw., oder auf eine Ebene höher, wie z.b. Simulation / TrafficLightControl usw.
+
 =======================
 
 =======IN ARBEIT=========
 
 =======================
+
+3. Je nach Bedarf, weitere Beschreibungen relevanten Zusammenhängen zwischen einzelnen Komponenten oder innerhalb der gleichen Komponente.
+
 # Logging - NLog
 =======================
 
@@ -11,6 +23,19 @@
 
 =======================
 # Simulation
+
+## Engine
+
+1. Klassendiagramm SimulationEngine:
+
+Variante 1:
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/ClassDiagramSimulationEnginde.png)
+
+Variante 2:
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/ClassDiagramSimulationEnginde_2.png)
+
+2. Schnittstellenbeschreibung (erst die globale Frage,siehe Vorwort, beantworten):
+
 =======================
 
 =======IN ARBEIT=========
@@ -22,12 +47,7 @@
 =======IN ARBEIT=========
 
 =======================
-## Engine
-=======================
 
-=======IN ARBEIT=========
-
-=======================
 ## Environment
 =======================
 
