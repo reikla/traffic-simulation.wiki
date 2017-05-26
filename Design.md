@@ -1,7 +1,7 @@
 # Vorwort
 Folgender Design basiert auf der Vorgegeben Architektur:
 
-![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V2.png)
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V3.png)
 
 Die Beschreibung erfolgt in mindestens zwei Schritten
 
