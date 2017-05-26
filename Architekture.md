@@ -116,6 +116,7 @@ WCF ist ist eine dienstorientierte Kommunikationsplattform für verteilte Anwend
 - Grafisch
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Dependencies_Graph.png)
 - Textuell
+
 Das Zusammenwirken der einzelnen Komponenten geschieht über die sogenannte Contracts, es sind die Schnittstellen, über die die gesamte Kommunikation abgewickelt wird. Die Aufbau ist auf der obere Grafik ersichtlich.
 
 ## Laufzeitsicht
