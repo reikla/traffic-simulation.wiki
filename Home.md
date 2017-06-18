@@ -22,4 +22,6 @@
 
 * Gerold Katzinger
 
+## Sonstiges
+
 [Nice to know](https://github.com/reikla/traffic-simulation/wiki/Nice-to-know)
