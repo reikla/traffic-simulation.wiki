@@ -28,15 +28,15 @@ unbedingt notwendig
 |Testbarkeit|Die einzelnen Komponenten konnen getrennt voneinander getestet werden.|
 
 ### Stakeholder
-| Rolle| Kontakt|Erwartungshaltung |
-| ------------- |:-------------|:-------------|
-|Roland Graf (Auftraggeber)|FH-Mail|Fertigstellung des Projekts nach Anforderungsdokument|
+| Roll|Erwartungshaltung |
+| -------------|:-------------|
+|Roland Graf (Auftraggeber)|Fertigstellung des Projekts nach Anforderungsdokument|
 |||Professionelle Architektur und Designdokumente|
-|Eduard Hirsch(Auftraggeber)|FH-Mail|Fertigstellung des Projekts nach Anforderungsdokument|
+|Eduard Hirsch(Auftraggeber)|Fertigstellung des Projekts nach Anforderungsdokument|
 |||Professionelle Architektur und Designdokumente|
-|Teammitglieder|FH-Mail|Beschreibung Softwarearchitektur|
-|||Leichte Umsetzbarkeit|
-|||Gut testbare Komponenten|
+|Teammitglieder|Beschreibung Softwarearchitektur|
+||Leichte Umsetzbarkeit|
+||Gut testbare Komponenten|
 
 ## Randbedingungen
 ### Technische Rahmenbedingungen
@@ -66,24 +66,12 @@ Die Verwaltung erfolgt über Github
 Alle relevanten Dokumente werden in Deutsch verfasst. Die Dokumentation im Sourcecode
 erfolgt in Englisch.
 
-**Konventionen**
-
-1. ====IN ARBEIT====
-2. ====IN ARBEIT====
-3. ====IN ARBEIT====
-
 ## Kontextabgrenzung
-=======================
+Grundsätzlich kann jede einzelne Komponente durch eine aus dem Dritt-System ersetzt oder erweitert werden. 
+Bei dieser Implementierung liegt der Fokus auf die Simulation-Komponente. Alle anderen Komponenten können unter der Einhaltung der Schnittstellendefinition problemlos ersetzt werden.
 
-=======IN ARBEIT=========
-
-=======================
 ### Technischer und fachlicher Kontext
-=======================
-
-=======IN ARBEIT=========
-
-=======================
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Kontext.png)
 ## Lösungsstrategie
 =======================
 
