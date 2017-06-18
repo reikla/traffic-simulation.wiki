@@ -2,11 +2,11 @@
 
 ## Die Dokumentation besteht aus folgenden Dokumenten:
 
-[Architektur](https://github.com/reikla/traffic-simulation/wiki/Architekture)
+[Architektur Dokumentation](https://github.com/reikla/traffic-simulation/wiki/Architektur-Dokumentation)
 
-[Design](https://github.com/reikla/traffic-simulation/wiki/Design)
+[Design Dokumentation](https://github.com/reikla/traffic-simulation/wiki/Design-Dokumentation)
 
-[Code Dokumenation](https://github.com/reikla/traffic-simulation/wiki/Api-Dokumenation)
+[Code Dokumentation](https://github.com/reikla/traffic-simulation/wiki/Code-Dokumenation)
 
 ## Zusatzaufgabe:
 
