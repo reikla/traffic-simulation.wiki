@@ -75,18 +75,19 @@ Bei dieser Implementierung liegt der Fokus auf die Simulation-Komponente. Alle a
 
 |Einzelne Systeme| Schnittstelle| Ausgetuschte Daten| 
 | ------------- |:-------------|:-------------|
-|Simulation|WCF|->|
-|||->|
-|||->|
-|||<-|
-|UI|WCF|->|
-|||->|
-|||->|
-|||<-|
-|Traffic Light Controll|WCF|->|
-|||->|
-|||->|
-|||<-|
+|Simulation|WCF|-> Simulationsstart|
+|||-> Simulationsstart OK|
+|||-> Simulationsstop|
+|||-> Auto defekt|
+|||<- Ampeln|
+|||<- Kanten|
+|||<- Knoten|
+|||<- Autos|
+|UI|WCF|<- Logik der Engine|
+|||-> GUI|
+|Traffic Light Controll|WCF|->Start|
+|||-> Stop|
+|||-> Step|
 ## Lösungsstrategie
 =======================
 
