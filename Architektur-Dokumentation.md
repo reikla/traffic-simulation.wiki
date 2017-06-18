@@ -88,12 +88,22 @@ Bei dieser Implementierung liegt der Fokus auf die Simulation-Komponente. Alle a
 |Traffic Light Controll|WCF|->Start|
 |||-> Stop|
 |||-> Step|
+
 ## Lösungsstrategie
-=======================
+Es sollen mehrere gekapselte Komponenten implementiert werden, die mittels WCF mit einander kommunizieren.
 
-=======IN ARBEIT=========
+Die Strategie basiert auf einem Knoten und Kanten Prinzip.
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Loesungsstrategie_1.1.PNG)
+Die Fahrzeuge bewegen sich auf den Kanten (= Straßen) und die Kanten haben Knoten (= Kreuzungen).
 
-=======================
+Der Straßennetz wird mittels einen Graph-Editor aufgebaut und in XML-Format für Weiterverarbeitung importiert.
+
+Die Autos bekommen bei erzeugen eine zufällige aber von Anfang an bekannte Route auf der sie sich bewegen.
+
+Folgende Qualitätsziele sollen am Anfang mindestens berücksichtigt werden:
+* geringe Komplexität und
+* Leichte Erweiterbarkeit (Hinsichtlich auf nicht vorhersehbare Aufgabenstellung)
+
 ## Bausteinsicht
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V3.png)
