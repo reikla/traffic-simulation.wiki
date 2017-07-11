@@ -183,12 +183,12 @@ Die VehicleHandoverLibrary verwendet eine Cloud-MessageQueue für den Datenausta
 ## Entwurfsentscheidungen
 Die Entwurfsentscheidungen basieren hauptsächlich auf oben genannte Konzepte. Bereits im Anfangsstadium des Projektes wurde entschieden die Kommunikation über WPF zu implementieren. Kurz danach fiel die Entscheidung im UI-Bereich mit Bootsrapper zu arbeiten um die Komplexität der Grafik gering zu halten.
 
-## Szenarien
-=======================
+## Qualitätsanforderungen
 
-=======IN ARBEIT=========
+### Qualitätsbaum
 
-=======================
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/qualie_baum.jpg)
+
 ## Risiken und technische Schulden
 =======================
 
