@@ -1,9 +1,21 @@
-Architektur Review Gruppe mit 5 Teilnehmern:
+# Architektur Review Gruppe mit 5 Teilnehmern:
+
+Am Ende dieser Review ist die Doku der Gruppe angehängt.
+
+Ablauf der Review:
+
+1. 
+2.
+3. 
 
 
 
 Original Architektur zum Zeitpunkt 11.07.2017 (Achtung, die Abbildungen Fehlen, sind aber bei der Gruppe Alle Vorhanden):
-
+----------------------------------------------------------------------------------
+----------------------------------------------------------------------------------
+----------------------------------------------------------------------------------
+----------------------------------------------------------------------------------
+----------------------------------------------------------------------------------
 Diese Seite beschreibt die Architektur der Straßenverkehrssimulation die im Zuge des Labors "Software Architekturen" an der FH Salzburg entwickelt wird.
 
 Dieses Dokument wurde nach der Architekturdokumentations-Vorlage arc42 aufgebaut: [ARC42](http://www.arc42.de/)
