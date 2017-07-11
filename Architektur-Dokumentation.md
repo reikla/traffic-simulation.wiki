@@ -152,12 +152,34 @@ Nach dem Punkt 6. beginnt die Simulation mit vorgegebenen Start- bzw. Defaultwer
 
 Die Simulationen der Gruppen laufen für gewöhnlich auf PCs/Notebooks/Workstations in einer .NET Umgebung. Über die VehicleHandoverLibrary können die einzelnen Simulationen der drei Laborgruppen Fahrzeuge übergeben. Dazu existiert in der Amazon Cloud im Simple Queue Service für jede Gruppe eine FIFO-Queue. Über die SQS-API werden in JSON serialisierte Fahrzeuge, welche eine Simulation verlassen in die jeweilige Queue der Gruppe gepusht. Simulationen anderer Gruppen können Queues anderer Gruppen abonnieren und somit die Fahrzeuge in Echtzeit erhalten.
 
-## Konzepte
-=======================
+## Querschnittliche Konzepte
 
-=======IN ARBEIT=========
+### Konzept 1: WCF (Definitionsquelle Wikipedia)
 
-=======================
+Die WCF abstrahiert das Konzept des Endpunktes durch eine Trennung in Address, Binding und Contract (ABC-Prinzip).
+Die Address (Adresse) ist ein URI, der den Ort des Dienstes beschreibt und somit seine Erreichbarkeit für die Dienstkonsumenten kennzeichnet.
+Das Binding (Anbindung) beschreibt die Art der Kommunikation, worunter unter anderem die Merkmale der Kodierung und des Protokolls fallen.
+Der Contract (Vertrag) stellt die Dienstdefinition, insbesondere die zur Verfügung gestellten Methoden beinhaltend, dar.
+
+Die Bausteinsicht verdeutlicht die Anwendung dieses Konzeptes:
+
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V3.png)
+
+### Konzept 2: Straßennetzgenerierug
+
+Die Generierung erfolgt mittels "GraphML File Format".
+
+Die GraphML Dateierweiterung wird von Dateien, die mit Programmen ähnlich dem von yEd verwendet. Dieses Programm ist ein beliebtes Diagramm Schöpfer oder diagramming Programm, das große Mengen an Datum aufnehmen kann.  GraphML besteht aus Extensible Markup Language oder XML, die es Format sowohl Mensch und Maschine lesbar so dass diese Datei macht zu viele Möglichkeiten der grafischen Formen wie Hypergraphen, gemischte Grafiken und ungerichteten und gerichteten Graphen decken. Diese Diagramme verwenden Knoten und Kanten, die Zahlenwert darstellen werden von den Benutzern definiert.
+
+### Konzept 3: UI - Der Bootstrapper für die Anwendung:
+
+Verbindet mit dem SimulationService, aktualisiert den Service per Timer und zeichnet erneut via Timer.
+Bootstrapper implementiert Prism.Unity.UnityBootstrapper, die eine Basisklasse ist, die eine grundlegende Bootstrapping-Sequenz bereitstellt. Diese registriert die meisten Prism Library-Assets in einem Microsoft.Practices.Unity.IUnityContainer 
+
+### Konzept 4: Cloud-MessageQueue für Fahrzeugaustausch
+
+Die VehicleHandoverLibrary verwendet eine Cloud-MessageQueue für den Datenaustausch zwischen den Gruppen. Dadurch können Fahrzeuge in Echtzeit zwischen entfernten Systemen übertragen werden. Es spielt dabei keine Rolle in welcher Programmiersprache die Systeme entwickelt wurden bzw. in welcher Laufzeitumgebung diese laufen, solange gegen die SQS-API entwickelt wird. Somit wäre es beispielsweise auch problemlos möglich, Simulationen die in Java o.Ä. programmiert wurden anzubinden.
+
 ## Entwurfsentscheidungen
 =======================
 
