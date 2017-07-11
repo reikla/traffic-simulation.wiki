@@ -134,18 +134,17 @@ WCF ist ist eine dienstorientierte Kommunikationsplattform für verteilte Anwend
 Das Zusammenwirken der einzelnen Komponenten geschieht über die sogenannte Contracts, es sind die Schnittstellen, über die die gesamte Kommunikation abgewickelt wird. Die Abhängigkeiten ist auf der obere Grafik vereinfacht ersichtlich.
 
 ## Laufzeitsicht
-Die Beschreibung erfolgt in Form einer einfach Aufzählung um das Verständnis des Konzeptes einfach zu halten.
+Die Beschreibung erfolgt in Form einer einfachen Aufzählung um das Verständnis des Konzeptes einfach zu halten.
 
 Startreihenfolge:
 
-1. Applikation (Start)
+1. Applikation (Manuell)
 2. Logging (Automatisch)
 Ab hier werden nötige Abfolgen des Programms mitprotokolliert. Fall die UI abstürzen sollte, kann man im Logging ansehen ob die Simulation technisch nach wie vor läuft
 3. Simulation - Webservice (Automatisch)
 4. Ampelsteuerung (Automatisch)
 5. Userinterface (Automatisch)
-6. Connect (Manuell über einen Button)
-7. Start der Simulation (Button "Play")
+6. Start der Simulation (Manuell)
 
 =======================
 
