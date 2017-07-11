@@ -2,7 +2,7 @@
 
 Am Ende dieser Review ist die Doku der Gruppe angehängt.
 
-Ablauf der Review:
+Ablauf und Merkmale der Review:
 
 1. 
 2.
