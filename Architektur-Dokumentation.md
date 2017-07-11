@@ -181,11 +181,8 @@ Bootstrapper implementiert Prism.Unity.UnityBootstrapper, die eine Basisklasse i
 Die VehicleHandoverLibrary verwendet eine Cloud-MessageQueue für den Datenaustausch zwischen den Gruppen. Dadurch können Fahrzeuge in Echtzeit zwischen entfernten Systemen übertragen werden. Es spielt dabei keine Rolle in welcher Programmiersprache die Systeme entwickelt wurden bzw. in welcher Laufzeitumgebung diese laufen, solange gegen die SQS-API entwickelt wird. Somit wäre es beispielsweise auch problemlos möglich, Simulationen die in Java o.Ä. programmiert wurden anzubinden.
 
 ## Entwurfsentscheidungen
-=======================
+Die Entwurfsentscheidungen basieren hauptsächlich auf oben genannte Konzepte. Bereits im Anfangsstadium des Projektes wurde entschieden die Kommunikation über WPF zu implementieren. Kurz danach fiel die Entscheidung im UI-Bereich mit Bootsrapper zu arbeiten um die Komplexität der Grafik gering zu halten.
 
-=======IN ARBEIT=========
-
-=======================
 ## Szenarien
 =======================
 
