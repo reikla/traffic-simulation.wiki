@@ -1,7 +1,20 @@
 # Vorwort
-Folgender Design basiert auf der Vorgegeben Architektur:
+
+Bei der Planung und Implementierung des Projekts wurde darauf geachtet das durch eine lose Kopplung die Arbeitsteilung und erweiterung gewährleistet wird.
+Die Gliederung erfolgte durch eine Zusammenfassung von Assemblies zu logischen Komponenten. Die Zuordnung erfolgt hier über den Namespace.
+
+Die folgenden Design Entscheidungen und Vorgaben wurden aus dieser Architektur abgeleitet.
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V3.png)
+
+
+Folgende Design Entscheidungen wurden zu Anfang getroffen:
+* Verwendung von WCF Named Pipes um die logischen Komponenten miteinander zu verbinden.
+* Pro logischer Komponente muss es eine Assembly geben welche die Funktionen und Objekte bereit stellt welche über die WCF angeboten werden.
+* Eine zentrale Logging Komponente wird verwendet um eine gute Sichtbarkeit über die Events der Gesamten Applikation zu gewährleisten.
+* Die Simulations Komponenten sollen unabhängig vom UI laufen können. Dies wurde Entschieden um die Austauschbarkeit des UI's zu ermöglichen.
+
+
 
 Die Beschreibung erfolgt in mindestens zwei Schritten
 
