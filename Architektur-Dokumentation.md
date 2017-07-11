@@ -189,6 +189,18 @@ Die Entwurfsentscheidungen basieren hauptsächlich auf oben genannte Konzepte. B
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/qualie_baum.jpg)
 
+### Qualitätsszenarien
+1. Effizienz: die Performance des System wird durch VisualStudio Tools immer wieder geprüft. Geschickte Aufteilung der Prozesse in verschiedene Threads soll das Verbrauchsverhalten optimieren.
+2. Änderbarkeit: eine Modifizierung innerhalb des Codes ist unproblematisch aufgrund der laufenden Codedoku.
+3. Zuverlässigkeit: Die Zuverlässigkeit der einzelnen Komponenten wird einerseits durch Unit-Tests uns andererseits durch gegenseitiges manuelles Testing gewährleistet. Die Applikation wird immer lauffähig gehalten. Neue Implementierungen werden erst nach erfolgreiche Tests eingecheckt.
+4. Funktionalität: Das Verhalten innerhalb der Simulation soll technisch der Realität entsprechen. Es wird bewusst kein Fokus auf realistisch aussehende Straßen oder Fahrzeuge gelegt. Dafür sollen beispielsweise neue Straßen schnell und einfach neue gezeichnet werden.
+5. Benutzbarkeit: Die Benutzung soll intuitiv erfolgen. In der GUI werden nur wenige bzw. die notwendige Buttons zu Verfügung gestellt. Es soll ein Debug-Modus eingeführt werden um mehre Informationen pro Fahrzeug zu zeigen
+6. Übertragbarkeit: Eine Anpassung soll unkompliziert und schnell sein. Durch Benutzung von mehreren logisch und unabhängig aufgebauten Komponenten, können diese durch eine andere Komponente ausgetauscht werden. 
+
+# 11. Risiken und technische Schulden
+Aktuelle technische Schulden:
+
+
 ## Risiken und technische Schulden
 =======================
 
