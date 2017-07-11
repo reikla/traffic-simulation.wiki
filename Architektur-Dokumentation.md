@@ -202,14 +202,4 @@ Aktuelle technische Schulden:
 
 
 ## Risiken und technische Schulden
-=======================
-
-=======IN ARBEIT=========
-
-=======================
-## Glossar
-=======================
-
-=======IN ARBEIT=========
-
-=======================
+durch von Anfang an durchdachtes Konzept und gute Zusammenarbeit in Team gab es keine grobe Risiken oder technischen Schulden.
