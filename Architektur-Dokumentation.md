@@ -146,17 +146,12 @@ Ab hier werden nötige Abfolgen des Programms mitprotokolliert. Fall die UI abst
 5. Userinterface (Automatisch)
 6. Start der Simulation (Manuell)
 
-=======================
+Nach dem Punkt 6. beginnt die Simulation mit vorgegebenen Start- bzw. Defaultwerten an zu laufen.
 
-=======IN ARBEIT=========
-
-=======================
 ## Verteilungssicht
-=======================
 
-=======IN ARBEIT=========
+Die Simulationen der Gruppen laufen für gewöhnlich auf PCs/Notebooks/Workstations in einer .NET Umgebung. Über die VehicleHandoverLibrary können die einzelnen Simulationen der drei Laborgruppen Fahrzeuge übergeben. Dazu existiert in der Amazon Cloud im Simple Queue Service für jede Gruppe eine FIFO-Queue. Über die SQS-API werden in JSON serialisierte Fahrzeuge, welche eine Simulation verlassen in die jeweilige Queue der Gruppe gepusht. Simulationen anderer Gruppen können Queues anderer Gruppen abonnieren und somit die Fahrzeuge in Echtzeit erhalten.
 
-=======================
 ## Konzepte
 =======================
 
