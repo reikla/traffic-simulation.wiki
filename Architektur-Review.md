@@ -27,37 +27,69 @@ Die Szenarien dienen zur Beschreibung der Tätigkeiten, die das System momentan 
 
 Priorität-stufen 1-3 (wobei 1 ist hoch und 3 Niedrig)
 
-1.0 In der Simulation gibt es LKW's und PKW's -> Prio 1 
+1.0 In der Simulation gibt es LKW's und PKW's -> Prio 1 -> DS
 
-1.1 In die Simulation können weitere Attribute berücksichtigt werden, wie Motorrad, Straßenbahn, Fußgänger -> Prio 3
+1.1 In die Simulation können weitere Attribute berücksichtigt werden, wie Motorrad, Straßenbahn, Fußgänger -> Prio 3 -> IS
 
-2.0 Es muss ein Zusammenhängendes Straßennetz bestehen -> Prio 1
+2.0 Es muss ein Zusammenhängendes Straßennetz bestehen -> Prio 1 -> DS
 
-2.1 Die Straße kann durch Benutzer via GUI konfiguriert werden -> Prio 2
+2.1 Die Straße kann durch Benutzer via GUI konfiguriert werden -> Prio 2 -> IS
 
-3.0 Es gibt geregelte und ungeregelte Kreuzungen -> Prio 1
+3.0 Es gibt geregelte und ungeregelte Kreuzungen -> Prio 1 -> DS
 
-3.1 Regegeöung kann über Verkehrszeichen erfolgen -> Prio 3
+3.1 Regelung kann über Verkehrszeichen erfolgen -> Prio 3 -> DS 
 
-4.0 Auf den Straßen gibt es Ampeln, die Fix über die Konfiguration Anfangs platziert werden -> Prio 1
+4.0 Auf den Straßen gibt es Ampeln, die Fix über die Konfiguration Anfangs platziert werden -> Prio 1 -> DS
 
-4.1 Die Ampeln können nicht nur bei Kreuzungen sondern auch entlang der Straße platziert werden -> Prio 2
+4.1 Die Ampeln können nicht nur bei Kreuzungen sondern auch entlang der Straße platziert werden -> Prio 2 -> IS
 
-4.2 Verhalten der Ampelanlage muss parametrisierbar sein. Regelung erfolgt über eigenen Prozess -> Prio 2
+4.2 Verhalten der Ampelanlage muss parametrisierbar sein. Regelung erfolgt über eigenen Prozess -> Prio 2 -> DS
 
-5.0 Anzahl der über Einfahrtsstraßen in das System zufahrenden Fahrzeuge über das Programm regelbar -> Prio 1
+5.0 Anzahl der über Einfahrtsstraßen in das System zufahrenden Fahrzeuge über das Programm regelbar -> Prio 1 -> 
 
-5.1 Der Benutzer kann die Anzahl der Straßen via GUI definieren -> Prio 2
+5.1 Der Benutzer kann die Anzahl der Straßen via GUI definieren -> Prio 2 -> IS
 
-6.0 Die Simulation besitzt eine grafische Darstellung und hat einfache Benutzerschnittstelle -> Prio 1
+6.0 Die Simulation besitzt eine grafische Darstellung und hat einfache Benutzerschnittstelle -> Prio 1 -> DS
 
-7.0 Die Simulationen sollen nun untereinander vernetzt werden. Das heißt, dass Fahrzeuge bei einer Straße einer Simulation ausfahren und dann in der anderen Simulation über eine Straße wieder einfahren können -> Prio 1
+7.0 Die Simulationen sollen nun untereinander vernetzt werden. Das heißt, dass Fahrzeuge bei einer Straße einer Simulation ausfahren und dann in der anderen Simulation über eine Straße wieder einfahren können -> Prio 1 -> IS 
 
-8.0 ES muss es möglich sein, beliebige Hindernisse auf der Straße ein-/ausschaltbar zu machen; z.B. per Mausklick defekte Autos bzw. Baustellen zu positionieren/definieren -> Prio 1
-
-8.1 Ein Umfahren der Hindernisse mit eigens dafür definierten Straßen ist nicht erlaubt -> Prio 2
+8.0 ES muss es möglich sein, beliebige Hindernisse auf der Straße ein-/ausschaltbar zu machen; z.B. per Mausklick defekte Autos bzw. Baustellen zu positionieren/definieren -> Prio 1 -> IS
+ 
+8.1 Ein Umfahren der Hindernisse mit eigens dafür definierten Straßen ist nicht erlaubt -> Prio 2 -> IS
 
 ## 3: Einzelne Bewertung der Szenarien
+Da Szenarien logisch auf einander folgen, wird die Beschreibung Punkt für Punkt unabhängig der Prio und Szenarioart durchgeführt.
+
+1.0 Prio 1 -> DS: im Code sind beide Fahrzeugarten LKW und PKW vorgesehen. Allerdings konnte man während der Simulations-start nur PKW gesichtet werden. Wahrscheinlich sollte lediglich die Startkonfiguration angepasst.
+
+1.1 Prio 3 -> IS: Die Option ist bis jetzt nicht implementiert, allerdings sollte das kein großer Aufwand mit sich bringen, da es um einen weiteren Agent handelt, das über eine Factory generiert wird.
+
+2.0 Es muss ein Zusammenhängendes Straßennetz bestehen -> Prio 1 -> DS: Es existiert ein fixes Straßennetz. Es ist nicht auf ersten Bl
+
+2.1 Die Straße kann durch Benutzer via GUI konfiguriert werden -> Prio 2 -> IS
+
+3.0 Es gibt geregelte und ungeregelte Kreuzungen -> Prio 1 -> DS
+
+3.1 Regelung kann über Verkehrszeichen erfolgen -> Prio 3 -> DS 
+
+4.0 Auf den Straßen gibt es Ampeln, die Fix über die Konfiguration Anfangs platziert werden -> Prio 1 -> DS
+
+4.1 Die Ampeln können nicht nur bei Kreuzungen sondern auch entlang der Straße platziert werden -> Prio 2 -> IS
+
+4.2 Prio 2 -> DS: Die Dauer der Rot/Grünphase ist einstellbar und zwar in einem Range zw. 4 und 59 sec. Eine Falscheingabe wurde abgefangen.
+
+5.0 Anzahl der über Einfahrtstraßen in das System zufahrenden Fahrzeuge über das Programm regelbar -> Prio 1 -> DS 
+
+5.1 Prio 2 -> IS: Nein, das ist nicht möglich. Der Aufwand für eine Umsetzung kann nicht eingeschätzt werden, da es nur eine fixe Karte gibt.
+
+6.0 Prio 1 -> DS: Absolut. Die Darstellung wurde der Realität angepasst und hat nur wenige Intuitive Verstellmöglichkeiten.
+
+7.0 Prio 1 -> IS: IS da man währen der Simulation nicht erkennen kann ob es ein eigenes oder Fremdes Fahrzeug ist. Wir gehen davon aus, dass dieses Feature nach der Kopplung wie erwartet funktioniert. 
+
+8.0 Prio 1 -> DS: Die beliebige Hindernisse sind derzeit nur die Autos. Diese können per Mauscklick angehalten werden. Es fällt auf, dass die Fahrzeuge nicht abrupt sonder durch verlangsamtes Auslaufen zum stehen bleiben.
+ 
+8.1 Prio 2 -> DS: Laut Designdokumentation sollte dieses Verhalten möglich sein (Sie Abschnitt:Auswirkungen Change Request "Überholen defekter Fahrzeuge"). Während der Simulation konnten wir das Verhalten nicht festgestellt werden. Nach dem Stoppen eines Autos bildet sich nach eine kurzen Zeit eine Stau und das defekte Fahrzeug wird nicht überholt.
+
 
 ## 4: Untersuchung von Szenariointeraktionen
 
