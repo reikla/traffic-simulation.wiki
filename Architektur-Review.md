@@ -60,25 +60,26 @@ Priorität-stufen 1-3 (wobei 1 ist hoch und 3 Niedrig)
 ## 3: Einzelne Bewertung der Szenarien
 Da Szenarien logisch auf einander folgen, wird die Beschreibung Punkt für Punkt unabhängig der Prio und Szenarioart durchgeführt.
 
-1.0 Prio 1 -> DS: im Code sind beide Fahrzeugarten LKW und PKW vorgesehen. Allerdings konnte man während der Simulations-start nur PKW gesichtet werden. Wahrscheinlich sollte lediglich die Startkonfiguration angepasst.
+1.0 Prio 1 -> DS: im Code sind beide Fahrzeugarten LKW und PKW vorgesehen. Allerdings konnte man während der Simulations-start nur PKW gesichtet werden. Wahrscheinlich sollte lediglich die Startkonfiguration angepasst werden.
 
 1.1 Prio 3 -> IS: Die Option ist bis jetzt nicht implementiert, allerdings sollte das kein großer Aufwand mit sich bringen, da es um einen weiteren Agent handelt, das über eine Factory generiert wird.
 
-2.0 Es muss ein Zusammenhängendes Straßennetz bestehen -> Prio 1 -> DS: Es existiert ein fixes Straßennetz. Es ist nicht auf ersten Bl
+2.0 Prio 1 -> DS: Es existiert ein fixes Straßennetz. Es ist nicht auf ersten Blick erkennbar welcher Aufwand für das Zusammenstelle dahinter steckt. Es empfiehlt sich evtl. auf die Grafik zu verzichten und dafür mittels einfachen Tool die Straßen in unterschiedlichen Ausprägungen zeichnen zu können. 
 
-2.1 Die Straße kann durch Benutzer via GUI konfiguriert werden -> Prio 2 -> IS
+2.1 Prio 2 -> IS: Diese Feature ist nicht gegeben und der Aufwand dafür kann unterschiedlich sein! Je nach dem, wie der Punkt 2.0 implementiert werden kann.
 
-3.0 Es gibt geregelte und ungeregelte Kreuzungen -> Prio 1 -> DS
+3.0 Prio 1 -> DS: Das Szenario funktioniert großteils. Man kann allerdings beobachten, dass die Fahrzeuge keine Rücksicht auf die Ampeln nehmen.
 
-3.1 Regelung kann über Verkehrszeichen erfolgen -> Prio 3 -> DS 
+3.1 Regelung kann über Verkehrszeichen erfolgen -> Prio 3 -> DS: Die Verkehrszeichen sind vorgesehen und grafisch im Einsatz. 
 
-4.0 Auf den Straßen gibt es Ampeln, die Fix über die Konfiguration Anfangs platziert werden -> Prio 1 -> DS
+4.0 Prio 1 -> DS: Ja, das ist gegeben.
 
-4.1 Die Ampeln können nicht nur bei Kreuzungen sondern auch entlang der Straße platziert werden -> Prio 2 -> IS
+4.1 Prio 2 -> IS: derzeit nicht möglich. Der Aufwand wird eher hoch eingeschätzt, da es noch nicht vorgesehen ist 
+ Gegenstände dynamisch auf der Straße zu platzieren.
 
 4.2 Prio 2 -> DS: Die Dauer der Rot/Grünphase ist einstellbar und zwar in einem Range zw. 4 und 59 sec. Eine Falscheingabe wurde abgefangen.
 
-5.0 Anzahl der über Einfahrtstraßen in das System zufahrenden Fahrzeuge über das Programm regelbar -> Prio 1 -> DS 
+5.0 Prio 1 -> DS: Ja, es ist regelbar, aber nicht über die GUI und wir können den Hintergrund dafür nicht herausfinden. 
 
 5.1 Prio 2 -> IS: Nein, das ist nicht möglich. Der Aufwand für eine Umsetzung kann nicht eingeschätzt werden, da es nur eine fixe Karte gibt.
 
