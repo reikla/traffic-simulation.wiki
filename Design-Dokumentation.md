@@ -20,6 +20,8 @@ Die Beschreibung erfolgt in mindestens zwei Schritten
 
 1. Bildliche Darstellung des Klassendiagramms jeweiliger Komponente.
 2. Schnittstellenbeschreibung (Die Frage ist, machen wir die Schnittstellenbeschreibung auf der Komponenteneben, wie z.B. Simulation.Engine / Simulation.WebService usw., oder auf eine Ebene höher, wie z.b. Simulation / TrafficLightControl usw.
+3. Je nach Bedarf, weitere Beschreibungen relevanten Zusammenhängen zwischen einzelnen Komponenten oder innerhalb der gleichen Komponente.
+
 
 =======================
 
@@ -27,7 +29,7 @@ Die Beschreibung erfolgt in mindestens zwei Schritten
 
 =======================
 
-3. Je nach Bedarf, weitere Beschreibungen relevanten Zusammenhängen zwischen einzelnen Komponenten oder innerhalb der gleichen Komponente.
+
 
 # Logging - NLog
 =======================
@@ -35,6 +37,20 @@ Die Beschreibung erfolgt in mindestens zwei Schritten
 =======IN ARBEIT=========
 
 =======================
+
+Um das Zentrale Logging zu ermöglichen wird das Framework Nlog (#link) eingesetzt. Dieses wird so eingesetzt das die abgesetzten Logs per udp an 127.0.0.1:9999 gesendet werden. Diese Konfiguration erlaubt es sehr einfach ein remote Logging einzurichten in dem eine neue IP Addresse konfiguriert wird.
+Als Logviewer und in unserem Fall auch Logserver wurde Sentinel (#link) verwendet. Dieses Tool erlaubt es die Log Nachrichten zu Filtern und bringt auch ein geeignetes User Interface mit. Die Debugging Arbeiten während der Entwicklung können damit im vollen Ausmaß abgedeckt werden.
+
+#Bild Sentinel
+
+Um Logging in einer Klasse zu ermöglichen ist es nötig eine Nlog.config im Assembly mit passendem Target pro Assembly zu haben. In der Klasse kann dann mit dem Aufruf 
+
+`private static readonly Logger Logger = LogManager.GetCurrentClassLogger();`
+
+Ein Logging Objekt erstellt werden. Die Verwendung sieht dann folgendermaßen aus
+
+`Logger.Trace("Starting Simulation");`
+
 # Simulation
 
 ## Contracts
