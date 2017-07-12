@@ -94,4 +94,12 @@ Da Szenarien logisch auf einander folgen, wird die Beschreibung Punkt für Punkt
 
 ## 4: Untersuchung von Szenariointeraktionen
 
+Für diesen Abschnitt konnten keine erkennbaren Überlappungen gefunden werden.
+
 ## 5: Gesamtbewertung
+
+Die Architektur stimmt dem Code und mit der gesamten Doku meistens über ein. Die Ordnungsstruktur in der Solution passt mit der Abbildung der Bausteinsicht zusammen.
+
+Es fällt auf, dass manches dokumentiertes Verhalten deckt sich (noch) nicht mit der laufende Simulation. Man kann aber im Code die Stellen finden mit entsprechenden Kommentaren was noch zu tun ist.  
+
+Die Architektur ist aus unserer Sicht stimmig und deckt sich auch mit dem gelieferten Source-Code. Die in der Architektur beschriebenen Komponenten sind zu erkennen.
