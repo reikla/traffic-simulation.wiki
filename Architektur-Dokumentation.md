@@ -122,6 +122,10 @@ Steuerung der Ampelanlagen.
 ### Logging
 Logging ist in eine eigenständige Komponente ausgelagert, da mindestens zwei Prozesse Log-Meldungen produzieren werden und das nicht über verschiedenste Logfiles verteilt werden soll.
 
+### Vehicle Handover Library
+
+Nach dem Change Request zur Mitte des Semesters, wurde die Message-Queue Komponente Vehicle Handover Library eingefügt. Hierzu wurde der Simple Queue Service der Amazon AWS Cloud genutzt. Beim Verlassen der Simulation wird die Fahrzeug-Beschreibung im JSON-Format in die Queue gepusht. Andere Simulationen können sich zur Queue subscriben und diese somit in Echtzeit erhalten und spawnen. Von eine andere Gruppe wurde hierzu für alle die "Vehicle-Handover-Library" zur Verfügung gestellt, die sich um das serialisieren und pushen der Fahrzeuge bzw. das asynchrone Erhalten von Fahrzeugen via Events kümmert. [Siehe dazu die Beschreibung](https://github.com/reikla/traffic-simulation/wiki/Vehicle-Handover-Library)
+
 ### Allgemeines
 Die Kommunikation zwischen den Komponenten wird mit WCF durchgeführt.
 WCF ist ist eine dienstorientierte Kommunikationsplattform für verteilte Anwendungen in Microsoft Windows. Sie führt viele Netzwerkfunktionen zusammen und stellt sie den Programmierern solcher Anwendungen standardisiert zur Verfügung.
