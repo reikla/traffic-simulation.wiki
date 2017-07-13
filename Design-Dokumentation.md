@@ -105,4 +105,15 @@ Eine Anforderung die sich im laufe der Erstellung des Projekts ergab war Debuggi
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/MainWindow_debugging_screenshot.PNG )
 
+# Programm Ablauf
 
+Laut Aufgabenstellung soll die Simulation aus VisualStudio herraus startbar sein. Dazu wurde im Assembly `TrafficSimulation.Simulation.Application` eine Klasse implementiert die alle Teile der Lösung startet.
+Die Klasse `Program` startet folgende Prozesse.
+
+* Logging Controller (nlog)
+* Simulations Komponente
+* Traffic Light Control Komponente
+* UI Komponente
+* Sentinel
+
+Die Simulation startet dann mit der ersten Verbindung des UI zu der Simulations Komponente.
