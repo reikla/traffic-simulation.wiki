@@ -4,7 +4,7 @@
 Beim Projekt "Traffc Sumulation" handelt es sich um ein FH-Projekt im Zuge der Lehrveranstaltng
 Softwarearchitektur. Die wesentliche Aufgabenstellung ist Entwurf, Dokumentation
 und Implementierung einer verteilten komponentenbasierten Verkehrsimulation
-gemäß des Anforderungsdokuments
+gemäß des [Anforderungsdokument](https://github.com/reikla/traffic-simulation/blob/master/doc/Anforderungsdokument_Verkehrsimulation.pdf)
 
 **Die Simulation sollte wie folgt unterstützen:**
 * Mikroskopische Simulation der Fahrzeuge (PKW und LKW) und Ampelanlagen
@@ -52,9 +52,9 @@ Arbeitspakete von einander unabhängig fertigstellen können.
 
 **Vorgehensmodell**
 
-Die Entwicklung erfolgt iterativ und agil. Oene Punkte werden in Paketen nach Scrum-
+Die Entwicklung erfolgt iterativ und agil. Offene Punkte werden in Paketen nach Scrum-
 Prinzip abgearbeitet. Die Architekturdokumentation, das Designdokument und die
-Umsetzung mussen bis Mitte Juli 2017 abgeschlossen werden. Bei relevanten Anderungen
+Umsetzung müssen bis Mitte Juli 2017 abgeschlossen werden. Bei relevanten Änderungen
 werde das entsprechende Dokument unverzüglich angepasst.
 
 **Sourcecodeverwaltung**
@@ -140,13 +140,13 @@ Startreihenfolge:
 
 1. Applikation (Manuell)
 2. Logging (Automatisch)
-Ab hier werden nötige Abfolgen des Programms mitprotokolliert. Fall die UI abstürzen sollte, kann man im Logging ansehen ob die Simulation technisch nach wie vor läuft
+Ab hier werden nötige Abfolgen des Programms mitprotokolliert. Fall die UI abstürzen sollte, kann man im Logging nachsehen ob die Simulation technisch nach wie vor läuft
 3. Simulation - Webservice (Automatisch)
 4. Ampelsteuerung (Automatisch)
 5. Userinterface (Automatisch)
 6. Start der Simulation (Manuell)
 
-Nach dem Punkt 6. beginnt die Simulation mit vorgegebenen Start- bzw. Defaultwerten an zu laufen.
+Nach dem Punkt 6. mittels Click auf definierten Startbutton beginnt die Simulation mit vorgegebenen Start- bzw. Defaultwerten an zu laufen.
 
 ## Verteilungssicht
 
@@ -193,13 +193,13 @@ Die Entwurfsentscheidungen basieren hauptsächlich auf oben genannte Konzepte. B
 1. Effizienz: die Performance des System wird durch VisualStudio Tools immer wieder geprüft. Geschickte Aufteilung der Prozesse in verschiedene Threads soll das Verbrauchsverhalten optimieren.
 2. Änderbarkeit: eine Modifizierung innerhalb des Codes ist unproblematisch aufgrund der laufenden Codedoku.
 3. Zuverlässigkeit: Die Zuverlässigkeit der einzelnen Komponenten wird einerseits durch Unit-Tests uns andererseits durch gegenseitiges manuelles Testing gewährleistet. Die Applikation wird immer lauffähig gehalten. Neue Implementierungen werden erst nach erfolgreiche Tests eingecheckt.
-4. Funktionalität: Das Verhalten innerhalb der Simulation soll technisch der Realität entsprechen. Es wird bewusst kein Fokus auf realistisch aussehende Straßen oder Fahrzeuge gelegt. Dafür sollen beispielsweise neue Straßen schnell und einfach neue gezeichnet werden.
-5. Benutzbarkeit: Die Benutzung soll intuitiv erfolgen. In der GUI werden nur wenige bzw. die notwendige Buttons zu Verfügung gestellt. Es soll ein Debug-Modus eingeführt werden um mehre Informationen pro Fahrzeug zu zeigen
+4. Funktionalität: Das Verhalten innerhalb der Simulation soll technisch der Realität entsprechen. Es wird bewusst kein Fokus auf realistisch aussehende Straßen oder Fahrzeuge gelegt. Dafür sollen beispielsweise neue Straßen schnell und einfach gezeichnet werden können.
+5. Benutzbarkeit: Die Benutzung soll intuitiv erfolgen. In der GUI werden nur wenige bzw. die notwendige Buttons zu Verfügung gestellt. Es soll ein Debug-Modus eingeführt werden um mehrere Informationen pro Fahrzeug zeigen zu können
 6. Übertragbarkeit: Eine Anpassung soll unkompliziert und schnell sein. Durch Benutzung von mehreren logisch und unabhängig aufgebauten Komponenten, können diese durch eine andere Komponente ausgetauscht werden. 
 
 # 11. Risiken und technische Schulden
 Aktuelle technische Schulden:
-
+- keine
 
 ## Risiken und technische Schulden
 durch von Anfang an durchdachtes Konzept und gute Zusammenarbeit in Team gab es keine grobe Risiken oder technischen Schulden.
