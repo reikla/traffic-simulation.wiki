@@ -13,7 +13,7 @@ Ziel der Softwarearchitekturbewertung mittels [SAAM](https://de.wikipedia.org/wi
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/architktur_review.PNG)
 
-Das System besteht aus 5 Einzelnen Komponenten, die bereits in der Abbildung deutlich erklärt werden. Die Verbindungen unter den Komponenten sind eingezeichnet und man kann den Datenfluss bzw. die Interaktion erkennen und verstehen.
+Das System besteht aus 5 einzelnen Komponenten, die bereits in der Abbildung deutlich erklärt werden. Die Verbindungen unter den Komponenten sind eingezeichnet und man kann den Datenfluss bzw. die Interaktion erkennen und verstehen.
 
 
 
@@ -21,10 +21,10 @@ Das System besteht aus 5 Einzelnen Komponenten, die bereits in der Abbildung deu
 
 Die Szenarien dienen zur Beschreibung der Tätigkeiten, die das System momentan unterstützen muss oder eventuell in Zukunft unterstützen soll und werden in zwei Kategorien eingeteilt:
 
-* Direkte Szenarien, d.h. Szenarien, die mit der vorhandenen Architektur ohne Änderungen ausgeführt werden können
-* Indirekte Szenarien (Changecases oder Growthcases), d.h. Szenarien, zu deren Ausführung Änderungen an der Architektur vorgenommen werden müssen.
+* Direkte Szenarien (=DS), d.h. Szenarien, die mit der vorhandenen Architektur ohne Änderungen ausgeführt werden können
+* Indirekte Szenarien (=IS) (Changecases oder Growthcases), d.h. Szenarien, zu deren Ausführung Änderungen an der Architektur vorgenommen werden müssen.
 
-Priorität-stufen 1-3 (wobei 1 ist hoch und 3 Niedrig)
+Priorität-stufen 1-3 (wobei 1 hoch ist und 3 niedrig)
 
 1.0 In der Simulation gibt es LKW's und PKW's -> Prio 1 -> DS
 
@@ -38,7 +38,7 @@ Priorität-stufen 1-3 (wobei 1 ist hoch und 3 Niedrig)
 
 3.1 Regelung kann über Verkehrszeichen erfolgen -> Prio 3 -> DS 
 
-4.0 Auf den Straßen gibt es Ampeln, die Fix über die Konfiguration Anfangs platziert werden -> Prio 1 -> DS
+4.0 Auf den Straßen gibt es Ampeln, die anfangs fix über die Konfiguration platziert werden -> Prio 1 -> DS
 
 4.1 Die Ampeln können nicht nur bei Kreuzungen sondern auch entlang der Straße platziert werden -> Prio 2 -> IS
 
@@ -57,13 +57,13 @@ Priorität-stufen 1-3 (wobei 1 ist hoch und 3 Niedrig)
 8.1 Ein Umfahren der Hindernisse mit eigens dafür definierten Straßen ist nicht erlaubt -> Prio 2 -> DS
 
 ## 3: Einzelne Bewertung der Szenarien
-Da Szenarien logisch auf einander folgen, wird die Beschreibung Punkt für Punkt unabhängig der Prio und Szenarioart durchgeführt.
+Da Szenarien logisch aufeinanderfolgen, wird die Beschreibung Punkt für Punkt unabhängig der Prio und Szenarioart durchgeführt.
 
 1.0 Prio 1 -> DS: im Code sind beide Fahrzeugarten LKW und PKW vorgesehen. Allerdings konnte man während der Simulations-start nur PKW gesichtet werden. Wahrscheinlich sollte lediglich die Startkonfiguration angepasst werden.
 
-1.1 Prio 3 -> GS: Die Option ist bis jetzt nicht implementiert, allerdings sollte das kein großer Aufwand mit sich bringen, da es um einen weiteren Agent handelt, das über eine Factory generiert wird.
+1.1 Prio 3 -> GS: Die Option ist bis jetzt nicht implementiert, allerdings sollte das keinen großen Aufwand mit sich bringen, da es um einen weiteren Agenten handelt, der über eine Factory generiert wird.
 
-2.0 Prio 1 -> DS: Es existiert ein fixes Straßennetz. Es ist nicht auf ersten Blick erkennbar welcher Aufwand für das Zusammenstelle dahinter steckt. Es empfiehlt sich evtl. auf die Grafik zu verzichten und dafür mittels einfachen Tool die Straßen in unterschiedlichen Ausprägungen zeichnen zu können. Der tatsächlich angelegter Kurs entspricht nicht der Grafik. Man sieht das wenn die Option F2 ausgewählt ist. Als Verbesserung könnte man die sichtbaren Straßen bis zu Ende vernetzen. Aber für eine einfache Simulation ist das Ausreichend
+2.0 Prio 1 -> DS: Es existiert ein fixes Straßennetz. Es ist nicht auf ersten Blick erkennbar welcher Aufwand für das Zusammenstelle dahinter steckt. Es empfiehlt sich evtl. auf die Grafik zu verzichten und dafür mittels einfachen Tools die Straßen in unterschiedlichen Ausprägungen zeichnen zu können. Der tatsächlich angelegte Kurs entspricht nicht der Grafik. Man sieht das wenn die Option F2 ausgewählt ist. Als Verbesserung könnte man die sichtbaren Straßen bis zu Ende vernetzen. Aber für eine einfache Simulation ist das ausreichend.
 
 2.1 Prio 2 -> IS: Diese Feature ist nicht gegeben und der Aufwand dafür kann unterschiedlich sein! Je nach dem, wie der Punkt 2.0 implementiert werden kann.
 
@@ -82,13 +82,13 @@ Da Szenarien logisch auf einander folgen, wird die Beschreibung Punkt für Punkt
 
 5.1 Prio 2 -> IS: Nein, das ist nicht möglich. Der Aufwand für eine Umsetzung kann nicht eingeschätzt werden, da es nur eine fixe Karte gibt.
 
-6.0 Prio 1 -> DS: Absolut. Die Darstellung wurde der Realität angepasst und hat nur wenige Intuitive Verstellmöglichkeiten.
+6.0 Prio 1 -> DS: Absolut. Die Darstellung wurde der Realität angepasst und hat nur wenige intuitive Verstellmöglichkeiten.
 
-7.0 Prio 1 -> DS: allerdings kann man währen der Simulation nicht erkennen ob es ein eigenes oder Fremdes Fahrzeug ist. Wir gehen davon aus, dass dieses Feature bereits besteht aber noch zu Ende Implementiert werden muss.
+7.0 Prio 1 -> DS: allerdings kann man während der Simulation nicht erkennen, ob es ein eigenes oder fremdes Fahrzeug ist. Wir gehen davon aus, dass dieses Feature bereits besteht aber noch zu ende implementiert werden muss.
 
-8.0 Prio 1 -> DS: Die beliebige Hindernisse sind derzeit nur die Autos. Diese können per Mausklick angehalten werden. Es fällt auf, dass die Fahrzeuge nicht abrupt sonder durch verlangsamtes Auslaufen zum stehen bleiben. Die Autos können zum Zeitpunkt der Review nicht entfernt werden, lediglich nur als Defekt markiert. Nach der rückgängige Markierung fährt das Fahrzeug wieder weiter und die Stau löst sich auf.
+8.0 Prio 1 -> DS: Die beliebige Hindernisse sind derzeit nur die Autos. Diese können per Mausklick angehalten werden. Es fällt auf, dass die Fahrzeuge nicht abrupt sonder durch verlangsamtes Auslaufen stehen bleiben. Die Autos können zum Zeitpunkt der Review nicht entfernt werden, lediglich nur als defekt markiert. Nach der rückgängige Markierung fährt das Fahrzeug wieder weiter und die Stau löst sich auf.
  
-8.1 Prio 2 -> DS: Laut Designedokumentation sollte dieses Verhalten möglich sein (Sie Abschnitt:Auswirkungen Change Request "Überholen defekter Fahrzeuge"). Während der Simulation konnten wir das Verhalten nicht festgestellt werden. Nach dem Stoppen eines Autos bildet sich nach eine kurzen Zeit eine Stau und das defekte Fahrzeug wird nicht überholt. In der Doku sollten die dahinter fahrende Fahrzeuge erkennen, dass der Vordermann steht. Danach wird dynamisch eine "Umgehungspunkt" eingerichtet, in dem das Fahrzeug auf die Gegenfahrbahn ausweicht und das kaputte Auto umfährt. Es ist zwar ein "neue" Straße aber technisch der Realität angepasst.
+8.1 Prio 2 -> DS: Laut Designedokumentation sollte dieses Verhalten möglich sein (Siehe Abschnitt:Auswirkungen Change Request "Überholen defekter Fahrzeuge"). Während der Simulation konnten wir das Verhalten nicht feststellen. Nach dem Stoppen eines Autos bildet sich nach eine kurzen Zeit ein Stau und das defekte Fahrzeug wird nicht überholt. In der Doku sollten die dahinter fahrende Fahrzeuge erkennen, dass der Vordermann steht. Danach wird dynamisch eine "Umgehungspunkt" eingerichtet, in dem das Fahrzeug auf die Gegenfahrbahn ausweicht und das kaputte Auto umfährt. Es ist zwar ein "neue" Straße aber technisch der Realität angepasst.
 
 
 ## 4: Untersuchung von Szenariointeraktionen
