@@ -15,16 +15,11 @@ Folgende Design Entscheidungen wurden zu Anfang getroffen:
 * Die Simulations Komponenten sollen unabhängig vom UI laufen können. Dies wurde Entschieden um die Austauschbarkeit des UI's zu ermöglichen.
 
 # Logging - NLog
-=======================
-
-=======IN ARBEIT=========
-
-=======================
 
 Um das Zentrale Logging zu ermöglichen wird das Framework Nlog (http://nlog-project.org/) eingesetzt. Dieses wird so eingesetzt das die abgesetzten Logs per udp an 127.0.0.1:9999 gesendet werden. Diese Konfiguration erlaubt es sehr einfach ein remote Logging einzurichten in dem eine neue IP Addresse konfiguriert wird.
 Als Logviewer und in unserem Fall auch Logserver wurde Sentinel (https://sentinel.codeplex.com/) verwendet. Dieses Tool erlaubt es die Log Nachrichten zu Filtern und bringt auch ein geeignetes User Interface mit. Die Debugging Arbeiten während der Entwicklung können damit im vollen Ausmaß abgedeckt werden.
 
-![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/sentinel_screenshot.png )
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/sentinel_screenshot.PNG )
 
 Um Logging in einer Klasse zu ermöglichen ist es nötig eine Nlog.config im Assembly mit passendem Target pro Assembly zu haben. In der Klasse kann dann mit dem Aufruf 
 
@@ -60,7 +55,7 @@ Auszug Klassendiagramm SimulationEngine:
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Simulation_Engine_class_diagram.png )
 
-# WebService
+## WebService
 
 Dieses Assembly stellt die Schnittstelle nach aussen auf Komponenten Ebene dar.
 
@@ -87,7 +82,7 @@ Dieses Assembly stellt die Schnittstelle nach aussen auf Komponenten Ebene dar.
 
 =======================
 
-## UI
+# UI
 
 Das User Interface ist so designt das es sich zur Simulations Komponente verbindet und dort aktuelle Zustände der Simulation abfragt. Über das Userinterface können aber dennoch Aktionen in der Simulation ausgelöst werden, so wie Start, Pause, Einzeltick, Ampel Schaltung und Fahrzeuge als defekt makieren.
 
@@ -104,24 +99,21 @@ Zum zeichnen des Fensters wurde die Prism Library (https://github.com/PrismLibra
 
 Folgender Screenshot zeigt das UI welches auf diesem Weg erstellt worden ist.
 
-![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/MainWindow_screenshot.png )
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/MainWindow_screenshot.PNG )
 
 Eine Anforderung die sich im laufe der Erstellung des Projekts ergab war Debugging Informationen über das UI ausgeben zu können. Folgende Ansicht der Fahrzeuge konnte dies abdecken.
 
-![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/MainWindow_debugging_screenshot.png )
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/MainWindow_debugging_screenshot.PNG )
 
 
 
 
 ## View Model
-=======================
-
-=======IN ARBEIT=========
-
-=======================
 
 
 
+
+***
 
 
 # BESPRECHUNGSNOTIZEN 
