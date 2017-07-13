@@ -37,7 +37,7 @@ Die Simulations Komponente beinhaltet den Kern der Simulation. Alle Kopplungspun
 
 Die Definition von Objekten und Funktionen werden in einem eigenem "Contracts" Assembly definiert. Es werden sogenannte DataContracts und OperationContracts definiert. Diese definieren die Angebotene Schnittstelle der Simulationskomponente welche von anderen Komponenten über das Windows Communication Foundation (WCF) Framework erreichbar ist.
 
-## Contracts
+### Contracts
 
 Das Assembly `TrafficSimulation.Simulation.Contracts` beinhaltet die Schnittstellen Definitionen für die Simulationskomponente.
 Dazu wurden Objekte definiert welche die ausgetauschten Daten repräsentieren, und Methoden definiert welche Funktionalität nach aussen bringen.
@@ -46,7 +46,7 @@ Dazu wurden Objekte definiert welche die ausgetauschten Daten repräsentieren, u
 
 Das Interface `ISimulationService` welches die Definitionen der Methoden Beinhaltet wird in der Assembly `TrafficSimulation.Simulation.Webservice` implementiert.
 
-## Engine
+### Engine
 
 Die Engine ist der Kern der Simulation. Die Simulation hat einen "Tick" als kleinste Zeiteinheit. Wird eine Simulation durchgeführt ist dies aus Sicht der Engine eine abfolge von Ticks. Jedes Simulations Objekt hat eine Methode über die es "Tickable" wird.
 Es wird also pro Tick in der Simulation jedes Objekt über diese Methode aufgerufen. Dies ermöglicht eine atomare Simulation.
@@ -55,7 +55,7 @@ Auszug Klassendiagramm SimulationEngine:
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Simulation_Engine_class_diagram.png )
 
-## WebService
+### WebService
 
 Dieses Assembly stellt die Schnittstelle nach aussen auf Komponenten Ebene dar.
 
@@ -69,13 +69,13 @@ Dieses Assembly stellt die Schnittstelle nach aussen auf Komponenten Ebene dar.
 =======IN ARBEIT=========
 
 =======================
-## Contracts
+### Contracts
 =======================
 
 =======IN ARBEIT=========
 
 =======================
-## Engine
+### Engine
 =======================
 
 =======IN ARBEIT=========
@@ -86,7 +86,7 @@ Dieses Assembly stellt die Schnittstelle nach aussen auf Komponenten Ebene dar.
 
 Das User Interface ist so designt das es sich zur Simulations Komponente verbindet und dort aktuelle Zustände der Simulation abfragt. Über das Userinterface können aber dennoch Aktionen in der Simulation ausgelöst werden, so wie Start, Pause, Einzeltick, Ampel Schaltung und Fahrzeuge als defekt makieren.
 
-## Application
+### Application
 
 In diesem Assembly ist das UI definiert und das zugrundeliegende View Model. Das View Model bindet über WCF die benötigten Funktionen der anderen Komponenten ein.
 
@@ -94,7 +94,7 @@ In diesem Assembly ist das UI definiert und das zugrundeliegende View Model. Das
 
 Der Aufruf des Fensters und die Initialisierung der benötigten Verbindungen zur Simulations Komponente erfolgt in der Bootstrapper Klasse. 
 
-## Main Window
+### Main Window
 Zum zeichnen des Fensters wurde die Prism Library (https://github.com/PrismLibrary/Prism) verwendet. Diese erlaubt es einfache xaml Frontends zu erstellen und wurde gewählt um die Lernkurve flach zu halten, und schneller ein laufendes UI erstellen zu können.
 
 Folgender Screenshot zeigt das UI welches auf diesem Weg erstellt worden ist.
