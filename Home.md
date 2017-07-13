@@ -6,7 +6,7 @@
 
 [Design Dokumentation](https://github.com/reikla/traffic-simulation/wiki/Design-Dokumentation)
 
-[Code Dokumentation](https://github.com/reikla/traffic-simulation/wiki/Code-Documentation)
+[Code Dokumentation](https://reikla.github.io/traffic-simulation/docs/html/edadfa07-2ce6-e2d3-4dc7-6949b25c46a6.htm)
 
 
 ## Zusatzaufgabe:
