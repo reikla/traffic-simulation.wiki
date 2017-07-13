@@ -41,7 +41,7 @@ unbedingt notwendig
 ## Randbedingungen
 ### Technische Rahmenbedingungen
 * C# / .NET
-* Visual Studio 2015 und höher Alternativ kann zur Entwicklung
+* Visual Studio 2015 und höher.
 Alternativ kann zur Entwicklung auch C#/Mono verwendet werden. Die Abgabe am Ende des Semesters hat aber ausnahmslos als Visual Studio Solution zu erfolgen!
 
 ### Organisatorische Rahmenbedingungen
