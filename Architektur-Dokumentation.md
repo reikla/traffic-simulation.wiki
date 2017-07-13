@@ -85,7 +85,7 @@ Bei dieser Implementierung liegt der Fokus auf die Simulation-Komponente. Alle a
 |||<- Autos|
 |UI|WCF|<- Logik der Engine|
 |||-> GUI|
-|Traffic Light Controll|WCF|->Start|
+|Traffic Light Control|WCF|->Start|
 |||-> Stop|
 |||-> Step|
 
@@ -124,7 +124,7 @@ Logging ist in eine eigenständige Komponente ausgelagert, da mindestens zwei Pr
 
 ### Vehicle Handover Library
 
-Nach dem Change Request zur Mitte des Semesters, wurde die Message-Queue Komponente Vehicle Handover Library eingefügt. Hierzu wurde der Simple Queue Service der Amazon AWS Cloud genutzt. Beim Verlassen der Simulation wird die Fahrzeug-Beschreibung im JSON-Format in die Queue gepusht. Andere Simulationen können sich zur Queue subscriben und diese somit in Echtzeit erhalten und spawnen. Von eine andere Gruppe wurde hierzu für alle die "Vehicle-Handover-Library" zur Verfügung gestellt, die sich um das serialisieren und pushen der Fahrzeuge bzw. das asynchrone Erhalten von Fahrzeugen via Events kümmert. [Siehe dazu die Beschreibung](https://github.com/reikla/traffic-simulation/wiki/Vehicle-Handover-Library)
+Nach dem Change Request zur Mitte des Semesters, wurde die Message-Queue-Komponente "Vehicle Handover Library" eingefügt. Hierzu wurde der Simple-Queue-Service der Amazon AWS Cloud genutzt. Beim Verlassen der Simulation wird die Fahrzeug-Beschreibung im JSON-Format in die Queue gepusht. Andere Simulationen können sich zur Queue subscriben und diese somit in Echtzeit erhalten und spawnen. Von einer anderen Gruppe wurde hierzu für alle die "Vehicle-Handover-Library" zur Verfügung gestellt, die sich um das Serialisieren und Pushen der Fahrzeuge bzw. das asynchrone Erhalten von Fahrzeugen via Events kümmert. [Siehe dazu die Beschreibung](https://github.com/reikla/traffic-simulation/wiki/Vehicle-Handover-Library)
 
 ### Allgemeines
 Die Kommunikation zwischen den Komponenten wird mit WCF durchgeführt.
