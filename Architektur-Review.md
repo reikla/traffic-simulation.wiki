@@ -5,8 +5,7 @@
 * Unterrainer Maximilian
 * Ziegler Markus
 
-Die Review basiert auf szenariobasierte Evaluierungsmethode SAAM „software architecture analysis method“. Diese Methode wurde ein mal in den Vorlesungen und weiteres mal als Quelle aus den vorgegeben Links im Labor vorgestellt.
-
+Die Review basiert auf szenariobasierte Evaluierungsmethode SAAM „software architecture analysis method“. Diese Methode wurde in den Vorlesungen und als Quelle aus den vorgegeben Links im Labor vorgestellt.
 
 Ziel der Softwarearchitekturbewertung mittels [SAAM](https://de.wikipedia.org/wiki/SAAM)  ist es, eine Softwarearchitektur auf ein oder mehrere bestimmte Qualitätsmerkmale hin zu untersuchen.
 
@@ -14,7 +13,7 @@ Ziel der Softwarearchitekturbewertung mittels [SAAM](https://de.wikipedia.org/wi
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/architktur_review.PNG)
 
-Das System besteht aus 5 Einzelnen Komponenten, die bereits in der Abbildung deutlich erklärt werden. Die Verbindungen unter den Komponenten sind eingezeichnet und man kann den Datenfluß bzw. die Interaktion erkennen und verstehen.
+Das System besteht aus 5 Einzelnen Komponenten, die bereits in der Abbildung deutlich erklärt werden. Die Verbindungen unter den Komponenten sind eingezeichnet und man kann den Datenfluss bzw. die Interaktion erkennen und verstehen.
 
 
 
@@ -29,7 +28,7 @@ Priorität-stufen 1-3 (wobei 1 ist hoch und 3 Niedrig)
 
 1.0 In der Simulation gibt es LKW's und PKW's -> Prio 1 -> DS
 
-1.1 In die Simulation können weitere Attribute berücksichtigt werden, wie Motorrad, Straßenbahn, Fußgänger -> Prio 3 -> IS
+1.1 In die Simulation können weitere Attribute berücksichtigt werden, wie Motorrad, Straßenbahn, Fußgänger -> Prio 3 -> DS
 
 2.0 Es muss ein Zusammenhängendes Straßennetz bestehen -> Prio 1 -> DS
 
@@ -45,26 +44,26 @@ Priorität-stufen 1-3 (wobei 1 ist hoch und 3 Niedrig)
 
 4.2 Verhalten der Ampelanlage muss parametrisierbar sein. Regelung erfolgt über eigenen Prozess -> Prio 2 -> DS
 
-5.0 Anzahl der über Einfahrtsstraßen in das System zufahrenden Fahrzeuge über das Programm regelbar -> Prio 1 -> 
+5.0 Anzahl der über Einfahrtstraßen in das System zufahrenden Fahrzeuge über das Programm regelbar -> Prio 1 -> 
 
 5.1 Der Benutzer kann die Anzahl der Straßen via GUI definieren -> Prio 2 -> IS
 
 6.0 Die Simulation besitzt eine grafische Darstellung und hat einfache Benutzerschnittstelle -> Prio 1 -> DS
 
-7.0 Die Simulationen sollen nun untereinander vernetzt werden. Das heißt, dass Fahrzeuge bei einer Straße einer Simulation ausfahren und dann in der anderen Simulation über eine Straße wieder einfahren können -> Prio 1 -> IS 
+7.0 Die Simulationen sollen untereinander vernetzt werden. Das heißt, dass Fahrzeuge bei einer Straße einer Simulation ausfahren und dann in der anderen Simulation über eine Straße wieder einfahren können -> Prio 1 -> DS 
 
-8.0 ES muss es möglich sein, beliebige Hindernisse auf der Straße ein-/ausschaltbar zu machen; z.B. per Mausklick defekte Autos bzw. Baustellen zu positionieren/definieren -> Prio 1 -> IS
+8.0 ES muss es möglich sein, beliebige Hindernisse auf der Straße ein-/ausschaltbar zu machen; z.B. per Mausklick defekte Autos bzw. Baustellen zu positionieren/definieren -> Prio 1 -> DS
  
-8.1 Ein Umfahren der Hindernisse mit eigens dafür definierten Straßen ist nicht erlaubt -> Prio 2 -> IS
+8.1 Ein Umfahren der Hindernisse mit eigens dafür definierten Straßen ist nicht erlaubt -> Prio 2 -> DS
 
 ## 3: Einzelne Bewertung der Szenarien
 Da Szenarien logisch auf einander folgen, wird die Beschreibung Punkt für Punkt unabhängig der Prio und Szenarioart durchgeführt.
 
 1.0 Prio 1 -> DS: im Code sind beide Fahrzeugarten LKW und PKW vorgesehen. Allerdings konnte man während der Simulations-start nur PKW gesichtet werden. Wahrscheinlich sollte lediglich die Startkonfiguration angepasst werden.
 
-1.1 Prio 3 -> IS: Die Option ist bis jetzt nicht implementiert, allerdings sollte das kein großer Aufwand mit sich bringen, da es um einen weiteren Agent handelt, das über eine Factory generiert wird.
+1.1 Prio 3 -> GS: Die Option ist bis jetzt nicht implementiert, allerdings sollte das kein großer Aufwand mit sich bringen, da es um einen weiteren Agent handelt, das über eine Factory generiert wird.
 
-2.0 Prio 1 -> DS: Es existiert ein fixes Straßennetz. Es ist nicht auf ersten Blick erkennbar welcher Aufwand für das Zusammenstelle dahinter steckt. Es empfiehlt sich evtl. auf die Grafik zu verzichten und dafür mittels einfachen Tool die Straßen in unterschiedlichen Ausprägungen zeichnen zu können. 
+2.0 Prio 1 -> DS: Es existiert ein fixes Straßennetz. Es ist nicht auf ersten Blick erkennbar welcher Aufwand für das Zusammenstelle dahinter steckt. Es empfiehlt sich evtl. auf die Grafik zu verzichten und dafür mittels einfachen Tool die Straßen in unterschiedlichen Ausprägungen zeichnen zu können. Der tatsächlich angelegter Kurs entspricht nicht der Grafik. Man sieht das wenn die Option F2 ausgewählt ist. Als Verbesserung könnte man die sichtbaren Straßen bis zu Ende vernetzen. Aber für eine einfache Simulation ist das Ausreichend
 
 2.1 Prio 2 -> IS: Diese Feature ist nicht gegeben und der Aufwand dafür kann unterschiedlich sein! Je nach dem, wie der Punkt 2.0 implementiert werden kann.
 
@@ -85,20 +84,25 @@ Da Szenarien logisch auf einander folgen, wird die Beschreibung Punkt für Punkt
 
 6.0 Prio 1 -> DS: Absolut. Die Darstellung wurde der Realität angepasst und hat nur wenige Intuitive Verstellmöglichkeiten.
 
-7.0 Prio 1 -> IS: IS da man währen der Simulation nicht erkennen kann ob es ein eigenes oder Fremdes Fahrzeug ist. Wir gehen davon aus, dass dieses Feature nach der Kopplung wie erwartet funktioniert. 
+7.0 Prio 1 -> DS: allerdings kann man währen der Simulation nicht erkennen ob es ein eigenes oder Fremdes Fahrzeug ist. Wir gehen davon aus, dass dieses Feature bereits besteht aber noch zu Ende Implementiert werden muss.
 
-8.0 Prio 1 -> DS: Die beliebige Hindernisse sind derzeit nur die Autos. Diese können per Mauscklick angehalten werden. Es fällt auf, dass die Fahrzeuge nicht abrupt sonder durch verlangsamtes Auslaufen zum stehen bleiben.
+8.0 Prio 1 -> DS: Die beliebige Hindernisse sind derzeit nur die Autos. Diese können per Mausklick angehalten werden. Es fällt auf, dass die Fahrzeuge nicht abrupt sonder durch verlangsamtes Auslaufen zum stehen bleiben. Die Autos können zum Zeitpunkt der Review nicht entfernt werden, lediglich nur als Defekt markiert. Nach der rückgängige Markierung fährt das Fahrzeug wieder weiter und die Stau löst sich auf.
  
-8.1 Prio 2 -> DS: Laut Designdokumentation sollte dieses Verhalten möglich sein (Sie Abschnitt:Auswirkungen Change Request "Überholen defekter Fahrzeuge"). Während der Simulation konnten wir das Verhalten nicht festgestellt werden. Nach dem Stoppen eines Autos bildet sich nach eine kurzen Zeit eine Stau und das defekte Fahrzeug wird nicht überholt.
+8.1 Prio 2 -> DS: Laut Designedokumentation sollte dieses Verhalten möglich sein (Sie Abschnitt:Auswirkungen Change Request "Überholen defekter Fahrzeuge"). Während der Simulation konnten wir das Verhalten nicht festgestellt werden. Nach dem Stoppen eines Autos bildet sich nach eine kurzen Zeit eine Stau und das defekte Fahrzeug wird nicht überholt. In der Doku sollten die dahinter fahrende Fahrzeuge erkennen, dass der Vordermann steht. Danach wird dynamisch eine "Umgehungspunkt" eingerichtet, in dem das Fahrzeug auf die Gegenfahrbahn ausweicht und das kaputte Auto umfährt. Es ist zwar ein "neue" Straße aber technisch der Realität angepasst.
 
 
 ## 4: Untersuchung von Szenariointeraktionen
+Bedeutung der Untersuchung nach [SAAM](https://de.wikipedia.org/wiki/SAAM):
 
-Für diesen Abschnitt konnten keine erkennbaren Überlappungen gefunden werden.
+Szenariointeraktion bedeutet, dass zwei oder mehr Szenarien Änderungen an derselben Komponente der Architektur erfordern. Eine hohe Szenariointeraktion kann auf zwei verschiedene Probleme hinweisen: Eine Komponente realisiert mehrere nicht zusammengehörige Funktionsbereiche. Die Architektur einer Komponente ist nicht ausreichend genau dokumentiert. In diesem Fall sollte Schritt 1 von SAAM (Architekturbeschreibung) noch einmal ausgeführt werden.
+
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/review_solution_1.PNG)
+
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/review_solution_2.PNG)
 
 ## 5: Gesamtbewertung
 
-Die Architektur stimmt dem Code und mit der gesamten Doku meistens über ein. Die Ordnungsstruktur in der Solution passt mit der Abbildung der Bausteinsicht zusammen.
+Die Architektur stimmt mit dem Code und der gesamten Doku meistens über ein. Die Ordnungsstruktur in der Solution passt mit der Abbildung der Bausteinsicht zusammen.
 
 Es fällt auf, dass manches dokumentiertes Verhalten deckt sich (noch) nicht mit der laufende Simulation. Man kann aber im Code die Stellen finden mit entsprechenden Kommentaren was noch zu tun ist.  
 
