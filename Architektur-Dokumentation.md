@@ -14,7 +14,7 @@ gemäß des [Anforderungsdokument](https://github.com/reikla/traffic-simulation/
 zufällig/individuell)
 * Verhalten der Lichtsteueranlage parametrierbar Regelung über eigenen Prozess
 * Anzahl der über Einfahrtstraßen in das System zufahrenden Fahrzeuge regelbar
-* Grasche Darstellung und einfache Benutzerschnittstelle Konguration-GUI nicht
+* Grafische Darstellung und einfache Benutzerschnittstelle Konguration-GUI nicht
 unbedingt notwendig
 
 ### Qualitätsziele
