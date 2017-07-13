@@ -63,24 +63,24 @@ Dieses Assembly stellt die Schnittstelle nach außen auf Komponenten-Ebene dar.
 
 
 
-# Traffc Light Control
-=======================
+# Traffic Light Control
 
-=======IN ARBEIT=========
-
-=======================
+Diese Komponente übernimmt die Steuerung der Ampeln in der Simulation. Die Simulations Komponente bietet dazu passende Funktionen über WCF an. Die Ampeln können über eine ID der Kreuzung zugeordnet werden und haben Informationen zu der Position innerhalb der Kreuzung.
+ 
 ### Contracts
-=======================
 
-=======IN ARBEIT=========
+Dieses Assembly definiert wie in den anderen Komponenten die Schnittstellendefiniton der TrafficLightControl Komponente. Im Webservice Assembly werden diese wiederum Implementiert. Folgende Funktionalitäten werden nach aussen bereitgestellt
+* Start TrafficLightControl
+* Stop TrafficLightControl
+* Step (einen Tick der Simulation durchführen)
+* SetLightRed
+* SetLightGreen
+* ResetInterval
 
-=======================
 ### Engine
-=======================
 
-=======IN ARBEIT=========
+In diesem Teil der Komponente wird die Logik zur Ampelsteuerung umgesetzt. Also die detailierten zeitlichen Abläufe der Schaltvorgänge passend zu der Position der Ampel.
 
-=======================
 
 # UI
 
