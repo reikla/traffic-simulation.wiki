@@ -1,23 +1,23 @@
 # Vorwort
 
-Bei der Planung und Implementierung des Projekts wurde darauf geachtet das durch eine lose Kopplung die Arbeitsteilung und erweiterung gewährleistet wird.
+Bei der Planung und Implementierung des Projekts wurde darauf geachtet das durch eine lose Kopplung die Arbeitsteilung und Erweiterung gewährleistet wird.
 Die Gliederung erfolgte durch eine Zusammenfassung von Assemblies zu logischen Komponenten. Die Zuordnung erfolgt hier über den Namespace.
 
-Die folgenden Design Entscheidungen und Vorgaben wurden aus dieser Architektur abgeleitet.
+Die folgenden Design-Entscheidungen und -Vorgaben wurden aus dieser Architektur abgeleitet.
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V3.png)
 
 
-Folgende Design Entscheidungen wurden zu Anfang getroffen:
+Folgende Design-Entscheidungen wurden zu Anfang getroffen:
 * Verwendung von WCF Named Pipes um die logischen Komponenten miteinander zu verbinden.
-* Pro logischer Komponente muss es eine Assembly geben welche die Funktionen und Objekte bereit stellt welche über die WCF angeboten werden.
-* Eine zentrale Logging Komponente wird verwendet um eine gute Sichtbarkeit über die Events der Gesamten Applikation zu gewährleisten.
-* Die Simulations Komponenten sollen unabhängig vom UI laufen können. Dies wurde Entschieden um die Austauschbarkeit des UI's zu ermöglichen.
+* Pro logischer Komponente muss es eine Assembly geben, welche die Funktionen und Objekte bereitstellt, welche über die WCF angeboten werden.
+* Eine zentrale Logging-Komponente wird verwendet um eine gute Sichtbarkeit über die Events der gesamten Applikation zu gewährleisten.
+* Die Simulations-Komponenten sollen unabhängig vom UI laufen können. Dies wurde entschieden um die Austauschbarkeit des UI's zu ermöglichen.
 
 # Logging - NLog
 
-Um das Zentrale Logging zu ermöglichen wird das Framework Nlog (http://nlog-project.org/) eingesetzt. Dieses wird so eingesetzt das die abgesetzten Logs per udp an 127.0.0.1:9999 gesendet werden. Diese Konfiguration erlaubt es sehr einfach ein remote Logging einzurichten in dem eine neue IP Addresse konfiguriert wird.
-Als Logviewer und in unserem Fall auch Logserver wurde Sentinel (https://sentinel.codeplex.com/) verwendet. Dieses Tool erlaubt es die Log Nachrichten zu Filtern und bringt auch ein geeignetes User Interface mit. Die Debugging Arbeiten während der Entwicklung können damit im vollen Ausmaß abgedeckt werden.
+Um das zentrale Logging zu ermöglichen wird das Framework Nlog (http://nlog-project.org/) eingesetzt. Dieses wird so eingesetzt das die abgesetzten Logs per UDP an 127.0.0.1:9999 gesendet werden. Diese Konfiguration erlaubt es sehr einfach ein remote Logging einzurichten in dem eine neue IP-Addresse konfiguriert wird.
+Als Logviewer und, in unserem Fall, auch Logserver wurde Sentinel (https://sentinel.codeplex.com/) verwendet. Dieses Tool erlaubt es die Log-Nachrichten zu filtern und bringt auch ein geeignetes User-Interface mit. Die Debugging- Arbeiten während der Entwicklung können damit im vollen Ausmaß abgedeckt werden.
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/sentinel_screenshot.PNG )
 
@@ -25,7 +25,7 @@ Um Logging in einer Klasse zu ermöglichen ist es nötig eine Nlog.config im Ass
 
 `private static readonly Logger Logger = LogManager.GetCurrentClassLogger();`
 
-Ein Logging Objekt erstellt werden. Die Verwendung sieht dann folgendermaßen aus
+Ein Logging-Objekt erstellt werden. Die Verwendung sieht dann folgendermaßen aus
 
 `Logger.Trace("Starting Simulation");`
 
