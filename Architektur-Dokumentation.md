@@ -1,7 +1,7 @@
 #  Architektur
 ## Einführung und Ziele
 ### Aufgabenstellung
-Beim Projekt "Traffc Sumulation" handelt es sich um ein FH-Projekt im Zuge der Lehrveranstaltng
+Beim Projekt "Traffc Sumulation" handelt es sich um ein FH-Projekt im Zuge der Lehrveranstaltung
 Softwarearchitektur. Die wesentliche Aufgabenstellung ist Entwurf, Dokumentation
 und Implementierung einer verteilten komponentenbasierten Verkehrsimulation
 gemäß des [Anforderungsdokument](https://github.com/reikla/traffic-simulation/blob/master/doc/Anforderungsdokument_Verkehrsimulation.pdf)
