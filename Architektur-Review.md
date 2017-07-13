@@ -96,14 +96,16 @@ Bedeutung der Untersuchung nach [SAAM](https://de.wikipedia.org/wiki/SAAM):
 
 Szenariointeraktion bedeutet, dass zwei oder mehr Szenarien Änderungen an derselben Komponente der Architektur erfordern. Eine hohe Szenariointeraktion kann auf zwei verschiedene Probleme hinweisen: Eine Komponente realisiert mehrere nicht zusammengehörige Funktionsbereiche. Die Architektur einer Komponente ist nicht ausreichend genau dokumentiert. In diesem Fall sollte Schritt 1 von SAAM (Architekturbeschreibung) noch einmal ausgeführt werden.
 
-![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/review_solution_1.PNG)
+In unteren Abbildung kann man erkennen, dass die Interaktionen (Rote Pfeile sind die Calls) meist nur zwischen einzelnen Komponenten statt finden. D.h. bei Änderungen müsste nur jeweils an einer Komponente durchgeführt werden.
+![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/review_solution_1.png)
 
-![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/review_solution_2.PNG)
+Weitere Untersuchungen mittel VisualStudio-Tool "Show on Code Map" hat keine Auffällige Überschneidungen ergeben.
+
 
 ## 5: Gesamtbewertung
 
 Die Architektur stimmt mit dem Code und der gesamten Doku meistens über ein. Die Ordnungsstruktur in der Solution passt mit der Abbildung der Bausteinsicht zusammen.
 
-Es fällt auf, dass manches dokumentiertes Verhalten deckt sich (noch) nicht mit der laufende Simulation. Man kann aber im Code die Stellen finden mit entsprechenden Kommentaren was noch zu tun ist.  
+Es fällt auf, dass manches dokumentiertes Verhalten deckt sich (noch) nicht mit der laufenden Simulation. Man kann aber im Code die Stellen mit entsprechenden Kommentaren was noch zu tun ist finden.  
 
-Die Architektur ist aus unserer Sicht stimmig und deckt sich auch mit dem gelieferten Source-Code. Die in der Architektur beschriebenen Komponenten sind zu erkennen.
+Die Architektur ist aus unserer Sicht stimmig und deckt sich auch mit dem gelieferten Source-Code. Die in der Architektur beschriebenen Komponenten sind in der Doku und Source-Code zu erkennen.
