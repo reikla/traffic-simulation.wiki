@@ -31,24 +31,24 @@ Ein Logging-Objekt erstellt werden. Die Verwendung sieht dann folgendermaßen au
 
 # Simulation
 
-Die Simulations Komponente beinhaltet den Kern der Simulation. Alle Kopplungspunkte werden über folgendes Assembly angeboten und entgegen genommen.
+Die Simulations-Komponente beinhaltet den Kern der Simulation. Alle Kopplungspunkte werden über folgendes Assembly angeboten und entgegen genommen.
 
 `TrafficSimulation.Simulation.WebService`
 
-Die Definition von Objekten und Funktionen werden in einem eigenem "Contracts" Assembly definiert. Es werden sogenannte DataContracts und OperationContracts definiert. Diese definieren die Angebotene Schnittstelle der Simulationskomponente welche von anderen Komponenten über das Windows Communication Foundation (WCF) Framework erreichbar ist.
+Die Definition von Objekten und Funktionen werden in einem eigenem "Contracts" Assembly definiert. Es werden sogenannte DataContracts und OperationContracts definiert. Diese definieren die angebotene Schnittstelle der Simulationskomponente, welche von anderen Komponenten über das Windows Communication Foundation (WCF) Framework erreichbar ist.
 
 ### Contracts
 
-Das Assembly `TrafficSimulation.Simulation.Contracts` beinhaltet die Schnittstellen Definitionen für die Simulationskomponente.
-Dazu wurden Objekte definiert welche die ausgetauschten Daten repräsentieren, und Methoden definiert welche Funktionalität nach aussen bringen.
+Das Assembly `TrafficSimulation.Simulation.Contracts` beinhaltet die Schnittstellen-Definitionen für die Simulationskomponente.
+Dazu wurden Objekte definiert, welche die ausgetauschten Daten repräsentieren, und Methoden definiert welche Funktionalität nach außen bringen.
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Simulation_Contracts_class_diagram_full.png )
 
-Das Interface `ISimulationService` welches die Definitionen der Methoden Beinhaltet wird in der Assembly `TrafficSimulation.Simulation.Webservice` implementiert.
+Das Interface `ISimulationService`, welches die Definitionen der Methoden beinhaltet, wird in der Assembly `TrafficSimulation.Simulation.Webservice` implementiert.
 
 ### Engine
 
-Die Engine ist der Kern der Simulation. Die Simulation hat einen "Tick" als kleinste Zeiteinheit. Wird eine Simulation durchgeführt ist dies aus Sicht der Engine eine abfolge von Ticks. Jedes Simulations Objekt hat eine Methode über die es "Tickable" wird.
+Die Engine ist der Kern der Simulation. Die Simulation hat einen "Tick" als kleinste Zeiteinheit. Wird eine Simulation durchgeführt ist dies aus Sicht der Engine eine abfolge von Ticks. Jedes Simulations-Objekt hat eine Methode über die es "Tickable" wird.
 Es wird also pro Tick in der Simulation jedes Objekt über diese Methode aufgerufen. Dies ermöglicht eine atomare Simulation.
 
 Auszug Klassendiagramm SimulationEngine:
@@ -57,7 +57,7 @@ Auszug Klassendiagramm SimulationEngine:
 
 ### WebService
 
-Dieses Assembly stellt die Schnittstelle nach aussen auf Komponenten Ebene dar.
+Dieses Assembly stellt die Schnittstelle nach außen auf Komponenten-Ebene dar.
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Simulation_Webservice_class_diagram_full.png )
 
@@ -84,7 +84,7 @@ Dieses Assembly stellt die Schnittstelle nach aussen auf Komponenten Ebene dar.
 
 # UI
 
-Das User Interface ist so designt das es sich zur Simulations Komponente verbindet und dort aktuelle Zustände der Simulation abfragt. Über das Userinterface können aber dennoch Aktionen in der Simulation ausgelöst werden, so wie Start, Pause, Einzeltick, Ampel Schaltung und Fahrzeuge als defekt makieren.
+Das User-Interface ist so designt, dass es sich zur Simulations-Komponente verbindet und dort aktuelle Zustände der Simulation abfragt. Über das Userinterface können aber dennoch Aktionen in der Simulation ausgelöst werden, so wie Start, Pause, Einzeltick, Ampel-Schaltung und Fahrzeuge als defekt makieren.
 
 ### Application
 
@@ -92,10 +92,10 @@ In diesem Assembly ist das UI definiert und das zugrundeliegende View Model. Das
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/UI_Application_class_diagram_full.png )
 
-Der Aufruf des Fensters und die Initialisierung der benötigten Verbindungen zur Simulations Komponente erfolgt in der Bootstrapper Klasse. 
+Der Aufruf des Fensters und die Initialisierung der benötigten Verbindungen zur Simulations-Komponente erfolgt in der Bootstrapper Klasse. 
 
 ### Main Window
-Zum zeichnen des Fensters wurde die Prism Library (https://github.com/PrismLibrary/Prism) verwendet. Diese erlaubt es einfache xaml Frontends zu erstellen und wurde gewählt um die Lernkurve flach zu halten, und schneller ein laufendes UI erstellen zu können.
+Zum Zeichnen des Fensters wurde die Prism Library (https://github.com/PrismLibrary/Prism) verwendet. Diese erlaubt es einfache xaml Frontends zu erstellen und wurde gewählt um die Lernkurve flach zu halten, und schneller ein laufendes UI erstellen zu können.
 
 Folgender Screenshot zeigt das UI welches auf diesem Weg erstellt worden ist.
 
@@ -105,15 +105,15 @@ Eine Anforderung die sich im laufe der Erstellung des Projekts ergab war Debuggi
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/MainWindow_debugging_screenshot.PNG )
 
-# Programm Ablauf
+# Programm-Ablauf
 
-Laut Aufgabenstellung soll die Simulation aus VisualStudio herraus startbar sein. Dazu wurde im Assembly `TrafficSimulation.Simulation.Application` eine Klasse implementiert die alle Teile der Lösung startet.
+Laut Aufgabenstellung soll die Simulation aus Visual Studio heraus startbar sein. Dazu wurde im Assembly `TrafficSimulation.Simulation.Application` eine Klasse implementiert die alle Teile der Lösung startet.
 Die Klasse `Program` startet folgende Prozesse.
 
-* Logging Controller (nlog)
-* Simulations Komponente
-* Traffic Light Control Komponente
-* UI Komponente
+* Logging-Controller (nlog)
+* Simulations-Komponente
+* Traffic-Light-Control-Komponente
+* UI-Komponente
 * Sentinel
 
-Die Simulation startet dann mit der ersten Verbindung des UI zu der Simulations Komponente.
+Die Simulation startet dann mit der ersten Verbindung des UI zu der Simulations-Komponente.
