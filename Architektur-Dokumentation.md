@@ -108,7 +108,7 @@ Folgende Qualitätsziele sollen am Anfang mindestens berücksichtigt werden:
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Architektur_V3.png)
 
-Die Traffic Simulation wird in vier verschiedene Komponenten aufgeteilt welche mit der Windows Communication Foundation (WCF) miteinander kommunizieren. Die WCF wurde ausgewählt da es damit sehr einfach möglich ist Interprozesskommunikation (IPC) zu implementieren und Diese in Zukunft sogar auf Webservices umzustellen um die Komponenten auf verschiedenen Systemen laufen zu lassen.
+Die Traffic Simulation wird in vier verschiedene Komponenten aufgeteilt welche mit der Windows Communication Foundation (WCF) miteinander kommunizieren. Die WCF wurde ausgewählt da es damit sehr einfach möglich ist Interprozesskommunikation (IPC) zu implementieren und diese in Zukunft sogar auf Webservices umzustellen, um die Komponenten auf verschiedenen Systemen laufen zu lassen.
 
 ### Simulation
 Beinhält die Simulationslogik, Steuerung und die Simulierten Objekte. Die Simulation ist unabhängig von jeglicher Anzeigetechnologie wie WPF oder Webtechniken.
@@ -120,7 +120,7 @@ Visualsierung der Simulation.
 Steuerung der Ampelanlagen. 
 
 ### Logging
-Logging ist in eine eigenständige Komponente ausgelagert, da mindestens zwei Prozesse Log Meldungen produzieren werden und das nicht über verschiedenste Logfiles verteilt werden soll.
+Logging ist in eine eigenständige Komponente ausgelagert, da mindestens zwei Prozesse Log-Meldungen produzieren werden und das nicht über verschiedenste Logfiles verteilt werden soll.
 
 ### Allgemeines
 Die Kommunikation zwischen den Komponenten wird mit WCF durchgeführt.
@@ -140,13 +140,13 @@ Startreihenfolge:
 
 1. Applikation (Manuell)
 2. Logging (Automatisch)
-Ab hier werden nötige Abfolgen des Programms mitprotokolliert. Fall die UI abstürzen sollte, kann man im Logging nachsehen ob die Simulation technisch nach wie vor läuft
+Ab hier werden nötige Abfolgen des Programms mitprotokolliert. Falls die UI abstürzen sollte, kann man im Logging nachsehen, ob die Simulation technisch nach wie vor läuft
 3. Simulation - Webservice (Automatisch)
 4. Ampelsteuerung (Automatisch)
 5. Userinterface (Automatisch)
 6. Start der Simulation (Manuell)
 
-Nach dem Punkt 6. mittels Click auf definierten Startbutton beginnt die Simulation mit vorgegebenen Start- bzw. Defaultwerten an zu laufen.
+Nach Punkt 6 mittels Klick auf definierten Startbutton, beginnt die Simulation mit vorgegebenen Start- bzw. Defaultwerten laufen.
 
 ## Verteilungssicht
 
@@ -169,7 +169,7 @@ Die Bausteinsicht verdeutlicht die Anwendung dieses Konzeptes:
 
 Die Generierung erfolgt mittels "GraphML File Format".
 
-Die GraphML Dateierweiterung wird von Dateien, die mit Programmen ähnlich dem von yEd verwendet. Dieses Programm ist ein beliebtes Diagramm Schöpfer oder diagramming Programm, das große Mengen an Datum aufnehmen kann.  GraphML besteht aus Extensible Markup Language oder XML, die es Format sowohl Mensch und Maschine lesbar so dass diese Datei macht zu viele Möglichkeiten der grafischen Formen wie Hypergraphen, gemischte Grafiken und ungerichteten und gerichteten Graphen decken. Diese Diagramme verwenden Knoten und Kanten, die Zahlenwert darstellen werden von den Benutzern definiert.
+Die GraphML Dateierweiterung wird von Dateien, die mit Programmen ähnlich dem von yEd erstellt werden, verwendet. Dieses Programm ist ein beliebtes Diagramm-Schöpfer- oder Diagramming-Programm, das große Mengen an Daten aufnehmen kann.  GraphML beruht auf der Extensible Markup Language oder XML. Das Format sowohl für Menschen, als auch maschinell  lesbar, so dass diese Datei es möglich macht, die vielen Formen wie Hypergraphen, gemischte Graphen und ungerichtete/gerichtete Graphen abzudecken. Diese Diagramme stellen Knoten, Kanten und Zahlenwerte dar, die vom Benutzer definiert wurden.
 
 ### Konzept 3: UI - Der Bootstrapper für die Anwendung:
 
