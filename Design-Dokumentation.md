@@ -105,14 +105,6 @@ Eine Anforderung die sich im laufe der Erstellung des Projekts ergab war Debuggi
 
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/MainWindow_debugging_screenshot.PNG )
 
-
-
-
-## View Model
-
-
-
-
 ***
 
 
