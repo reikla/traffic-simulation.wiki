@@ -73,7 +73,7 @@ Bei dieser Implementierung liegt der Fokus auf die Simulation-Komponente. Alle a
 ### Technischer und fachlicher Kontext
 ![](https://github.com/reikla/traffic-simulation/blob/master/doc/img/Kontext.png)
 
-|Einzelne Systeme| Schnittstelle| Ausgetuschte Daten| 
+|Einzelne Systeme| Schnittstelle| Ausgetauschte Daten| 
 | ------------- |:-------------|:-------------|
 |Simulation|WCF|-> Simulationsstart|
 |||-> Simulationsstart OK|
